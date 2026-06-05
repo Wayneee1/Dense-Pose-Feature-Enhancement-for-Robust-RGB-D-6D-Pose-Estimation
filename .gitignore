@@ -1,0 +1,150 @@
+pretrained_models
+.DS_Store
+# output dir
+/data
+/datasets
+*.so.*
+*.tar.gz
+*.egg-info*
+/output
+instant_test_output
+inference_test_output
+
+
+*.ttf
+*.jpg
+*.png
+*.txt
+
+# compilation and distribution
+__pycache__
+_ext
+*.pyc
+*.so
+detectron2.egg-info/
+build/
+dist/
+
+# pytorch/python/numpy formats
+*.pth
+*.pkl
+*.npy
+
+# ipython/jupyter notebooks
+*.ipynb
+**/.ipynb_checkpoints/
+
+# Editor temporaries
+*.swn
+*.swo
+*.swp
+*~
+
+# Pycharm editor settings
+.idea
+
+# VSCode editor settings
+.vscode
+.cache
+
+# project dirs
+/models
+/cir
+# pvnet-rendering
+bop_renderer
+pvnet-rendering
+
+# local datasets, outputs, checkpoints, and pretrained weights
+/checkpoints/
+/pretrained_models/
+/weights/
+/runs/
+/wandb/
+/tensorboard/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.h5
+*.hdf5
+
+# archives and compressed packages
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# large papers, generated documents, and office files
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+
+# logs and local debug artifacts
+*.log
+*.out
+*.err
+build_gdrnpp.txt
+debug.log
+desktop.ini
+
+# editor, assistant, and local tool state
+.cursor/
+.trae/
+.vs/
+.codex-skill-stage-humanizer/
+.tmp_pdf_text/
+
+# downloaded or vendored third-party source trees
+/detectron2_source/
+/src/diffusers/
+/opencv-*/
+/opencv_contrib-*/
+/dlib-*/
+/normalSpeed-master/
+/ECANet/
+
+# local generated images and paper assets
+/image/
+/image - 副本/
+/readme.assets/
+
+# paper drafts, submission materials, and author information
+/paper/
+
+# local analysis notes and draft markdown files
+/*.md
+*.md
+
+# local debug, test, and shell helper files
+debug*.py
+test*.py
+*.sh
+/scripts/
+
+# original core folder not included in public release
+/core/
+/configs/ECANet-master/ECANet-master/
+GDRNREADME.md
+fix_cuda_error.sh
+SOTA_difficulty_honest_analysis.md
+SAM6D_DATA_SIZE_HONEST_ANALYSIS.md
+SAM-6D_detailed_analysis.md
+honest_analysis_realistic_baselines.md
+METRIC_STRATEGY_ANALYSIS.md
+NEW_METHOD_STRATEGY.md
+FINAL_DECISION_SINGLE_VS_MULTI.md
+FINAL_HONEST_COMPARISON.md
+baseline_recommendation_2023+.md
+comprehensive_comparison_all_methods.md
+AGENTS.md
