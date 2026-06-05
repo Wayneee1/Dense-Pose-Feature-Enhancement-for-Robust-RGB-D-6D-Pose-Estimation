@@ -125,6 +125,8 @@ desktop.ini
 # local analysis notes and draft markdown files
 /*.md
 *.md
+!/readme.md
+!/README.md
 
 # local debug, test, and shell helper files
 debug*.py
